@@ -33,6 +33,9 @@ td{color:#C4C8CE}
 .note{border-left:none;padding:20px 22px;border-radius:12px;background:#17191D;border:1px solid #3A3F47}
 .meta{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:15px;color:#A9AEB6}
 .meta strong{color:#fff;font-weight:600}
+.shot{margin:8px 0 6px;border-radius:12px;overflow:hidden;border:1px solid #262A30;background:#fff}
+.shot img{display:block;width:100%;height:auto}
+.cap{font-size:14px;color:#A9AEB6;margin:6px 0 24px}
 </style>
 </head>
 <body>
@@ -52,9 +55,9 @@ td{color:#C4C8CE}
 
 <section class="grid" aria-label="Results">
 <div class="card"><p class="stat">4,650</p><p class="muted">products approved in Google Merchant Center, 0 rejected</p></div>
-<div class="card"><p class="stat">503</p><p class="muted">Google search impressions in 3 months</p></div>
-<div class="card"><p class="stat">7.2%</p><p class="muted">click rate from Google search (36 clicks)</p></div>
-<div class="card"><p class="stat">~45/day</p><p class="muted">impressions at the end of November, the highest so far</p></div>
+<div class="card"><p class="stat">+300%</p><p class="muted">Google Shopping clicks, last 28 days vs the period before (16 clicks)</p></div>
+<div class="card"><p class="stat">0 → 49</p><p class="muted">valid product listings in Google search results since September</p></div>
+<div class="card"><p class="stat">543</p><p class="muted">Google search impressions in 3 months, 36 clicks</p></div>
 </section>
 
 <section>
@@ -72,7 +75,11 @@ td{color:#C4C8CE}
 <h2>What I did</h2>
 
 <h3>1. Google Shopping free listings</h3>
-<p>I connected the store to Google Merchant Center and set up shipping and return policies for 23 EU countries and the US, matching the checkout exactly. All 4,650 product variants were approved, and products now show in Google Shopping at no cost.</p>
+<p>I connected the store to Google Merchant Center and set up shipping and return policies for 23 EU countries and the US, matching the checkout exactly. In early November thousands of products were limited; after fixing the missing data, all 4,650 product variants were approved, and products now show in Google Shopping at no cost.</p>
+<div class="shot"><img src="images/merchant-center-status.jpg" alt="Merchant Center product status chart: limited products in early November turn approved by November 9" loading="lazy"></div>
+<p class="cap">Product status, November 2026: limited products (yellow) fixed and approved (green) by 9 November.</p>
+<div class="shot"><img src="images/merchant-center-overview.jpg" alt="Merchant Center overview: 16 clicks in 28 days, up 300%, and 4.65K products approved" loading="lazy"></div>
+<p class="cap">Merchant Center overview: 16 Shopping clicks in 28 days (+300%), 4.65K products approved, 0 not approved.</p>
 
 <h3>2. Matching pages to real searches</h3>
 <p>In Search Console I looked at which searches already showed the site. Then I rewrote pages to answer those searches directly.</p>
@@ -86,6 +93,9 @@ td{color:#C4C8CE}
 </tbody>
 </table>
 </div>
+
+<div class="shot" style="margin-top:24px"><img src="images/merchant-listings.jpg" alt="Search Console merchant listings: valid items grew from 0 in September to 49, with 0 invalid" loading="lazy"></div>
+<p class="cap">Product listings shown in Google search grew from 0 to 49 valid items, with 0 errors.</p>
 
 <h3 style="margin-top:28px">3. Content that answers questions</h3>
 <p>I published blog posts based on searches people were already making, each linking to a product: a Christmas gift guide ("streetwear gift ideas") and "What Is Valhalla?" for the searches "valhalla" and "valhalla meaning", which link to the Valhalla tee.</p>
@@ -105,11 +115,14 @@ td{color:#C4C8CE}
 <h2>Results so far</h2>
 <ul>
 <li>4,650 products approved for Google Shopping, with 0 rejected</li>
-<li>Click rate of 7.2% from Google search</li>
-<li>Impressions rose to about 45 a day at the end of November, the highest level since the site launched</li>
+<li>Google Shopping clicks up 300% in the last 28 days</li>
+<li>Valid product listings in Google search grew from 0 to 49</li>
+<li>543 search impressions and 36 clicks in 3 months, with impressions reaching about 45 a day at the end of November, the highest level so far</li>
 <li>The brand name "vexta studio" started bringing its own clicks, which shows growing recognition</li>
 </ul>
-<div class="note" style="margin-top:20px">
+<div class="shot" style="margin-top:20px"><img src="images/search-console-performance.jpg" alt="Search Console performance, 3 months: 36 clicks, 543 impressions, impressions rising sharply at the end of November" loading="lazy"></div>
+<p class="cap">Search Console, last 3 months: impressions (purple) rising sharply after the November changes.</p>
+<div class="note">
 <p style="margin:0">Most page changes were made in late November, and Google usually needs a few weeks to react. I'm tracking clicks and positions for "cyber sigilism" and "valhalla meaning" and will update this page with the results.</p>
 </div>
 </section>
